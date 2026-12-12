@@ -31,6 +31,10 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+/**
+ * mc >= 26.4: subproject 26.4-merged
+ * mc <  26.4: subproject 1.15.2-fabric (main project)  <--------
+ */
 @Mixin(Commands.class)
 public abstract class CommandManagerMixin
 {

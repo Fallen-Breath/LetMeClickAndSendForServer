@@ -27,10 +27,16 @@ import net.minecraft.network.chat.TranslatableComponent;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 
-import static com.mojang.brigadier.arguments.StringArgumentType.getString;
-import static com.mojang.brigadier.arguments.StringArgumentType.greedyString;
 import static net.minecraft.commands.Commands.argument;
 import static net.minecraft.commands.Commands.literal;
+
+//#if MC >= 26.4
+//$$ import static net.minecraft.commands.arguments.StringArgument.getString;
+//$$ import static net.minecraft.commands.arguments.StringArgument.greedyString;
+//#else
+import static com.mojang.brigadier.arguments.StringArgumentType.getString;
+import static com.mojang.brigadier.arguments.StringArgumentType.greedyString;
+//#endif
 
 //#if MC >= 26.3
 //$$ import me.fallenbreath.letmeclickandsendforserver.mixins.accessors.MinecraftServerAccessor;
